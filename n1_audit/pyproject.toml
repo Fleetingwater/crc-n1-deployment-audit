@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "n1-audit"
+version = "0.1.0"
+description = "Single-sample prediction invariance audit"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[project.scripts]
+n1-audit = "n1_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["n1_audit"]

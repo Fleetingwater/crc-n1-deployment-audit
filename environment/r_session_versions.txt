@@ -1,0 +1,29 @@
+# Locked R runtime and core package versions used in the manuscript audit
+# Reference runtime: R version 4.4.2 (2024-10-31 ucrt)
+# Note: Third-party classifier packages and model weights are not redistributed;
+# see docs/DATA_AND_CLASSIFIER_SOURCES.md for official repositories and pinned commits.
+
+R==4.4.2
+
+# Bioconductor / transcriptomic preprocessing & pathway scoring
+GSVA==2.0.7
+BiocParallel==1.40.0
+sva==3.54.0
+edgeR==4.4.2
+limma==3.62.2
+genefilter==1.88.0
+AnnotationDbi==1.68.0
+org.Hs.eg.db==3.20.0
+GSEABase==1.68.0
+Biobase==2.66.0
+
+# Machine learning, survival, and utilities
+kernlab==0.9-33
+caret==7.0-1
+survival==3.8-3
+pROC==1.18.5
+locfit==1.5-9.12
+data.table==1.16.2
+matrixStats==1.4.1
+dplyr==1.1.4
+ggplot2==3.5.2
