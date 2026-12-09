@@ -57,7 +57,7 @@ This repository provides two clearly separated components:
 ## Installation
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone (https://github.com/Fleetingwater/crc-n1-deployment-audit)
 cd <REPOSITORY_DIR>
 
 # Install core Python dependencies (Python >= 3.11 recommended)
