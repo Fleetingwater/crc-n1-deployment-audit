@@ -54,10 +54,14 @@ This repository provides two clearly separated components:
 
 ---
 
+## Execution environments
+
+The historical GPU audit used Python 3.11.18, PyTorch 2.10.0+cu126 and R 4.4.2. The standalone `n1_audit` package requires Python ≥3.11, numpy and pandas. It runs without PyTorch.
+
 ## Installation
 
 ```bash
-git clone https://github.com/Fleetingwater/crc-n1-deployment-audit.git
+git clone https://github.com/Fleetingwater/crc-n1-deployment-audit
 cd crc-n1-deployment-audit
 
 # Install core Python dependencies (Python >= 3.11 recommended)
@@ -143,7 +147,20 @@ Full cohort eligibility definitions and pinned commit SHAs for all 12 classifier
   title   = {Peer-cohort dependence, reference transportability, and multiregional context in single-patient deployment of colorectal cancer transcriptomic classifiers},
   journal = {Genome Medicine},
   year    = {2026},
-  note    = {Submitted manuscript; Zenodo archive DOI to be inserted upon release}
+  note    = {Submitted manuscript}
+}
+```
+
+**Software citation**
+
+Software release v1.0.0, doi:10.5281/zenodo.24991566. The all-versions concept DOI is 10.5281/zenodo.24991565. [Versioned archive](https://doi.org/10.5281/zenodo.24991566)
+
+```bibtex
+@software{crc_n1_deployment_audit_v1,
+  title   = {CRC N=1 Deployment Audit},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.24991566},
+  url     = {https://github.com/Fleetingwater/crc-n1-deployment-audit}
 }
 ```
 
