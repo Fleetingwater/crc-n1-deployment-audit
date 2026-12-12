@@ -18,7 +18,7 @@ Code repository accompanying the manuscript:
 This repository provides two clearly separated components:
 
 1. **`n1_audit/` (standalone reusable verification package)**: A lightweight, MIT-licensed Python package (with a language-agnostic CSV CLI bridge for R and Python predictors) that tests whether a frozen classifier changes its call for an unchanged patient when co-submitted peers change. It runs out of the box with only `numpy` and `pandas`, including a self-contained synthetic demonstration and automated unit test suite.
-2. **`manuscript_scripts/` (manuscript bundling, plotting, and supplement scripts)**: Scripts for assembling derived summary tables, rendering publication vector figures (`Fig. 1`–`Fig. 5` and `Fig. S1`–`Fig. S4`), and building `Additional_file_1.pdf` (Figs. S1–S4), `Additional_file_2.xlsx` (Supplementary Tables S1–S6), and `Additional_file_3.pdf` (Supplementary Notes 1–2) from locally derived audit outputs.
+2. **`manuscript_scripts/` (manuscript bundling, plotting, and supplement scripts)**: Scripts for assembling derived summary tables, rendering publication vector figures (`Fig. 1`–`Fig. 5` and Supplementary Figs. 1–4), and building the accompanying supplementary figures, tables, and notes from locally derived audit outputs.
 
 **Compliance note**: No public patient expression matrices, clinical follow-up tables, or third-party classifier binaries/weights are redistributed here. Public cohort accessions and pinned commit hashes for all 12 classifier families (14 implementations; 10 executed) are documented in [docs/DATA_AND_CLASSIFIER_SOURCES.md](docs/DATA_AND_CLASSIFIER_SOURCES.md).
 
@@ -47,7 +47,7 @@ This repository provides two clearly separated components:
 │   ├── README.md
 │   ├── 01_data_freeze_bundle/          # Derived evidence bundling & consistency checks
 │   ├── 02_figures_v5/                  # Vector figure rendering & layout QA
-│   └── 03_tables_and_supp/             # Additional files 1–3 build scripts
+│   └── 03_tables_and_supp/             # Main tables and supplementary files build scripts
 └── docs/
     └── DATA_AND_CLASSIFIER_SOURCES.md  # Public cohorts & pinned 12-family / 14-implementation inventory
 ```
@@ -142,12 +142,11 @@ Full cohort eligibility definitions and pinned commit SHAs for all 12 classifier
 ## Citation
 
 ```bibtex
-@article{Chen2026_CRC_N1_Audit,
+@unpublished{Chen2026_CRC_N1_Audit,
   author  = {Chen, Bo and Zhou, Chuanyong and Chen, Jiangbo and Qi, Xinyu and Tan, Fei and Yao, Zhendan and Cui, Ming and Liu, Maoxing and Su, Xiangqian},
   title   = {Peer-cohort dependence, reference transportability, and multiregional context in single-patient deployment of colorectal cancer transcriptomic classifiers},
-  journal = {Genome Medicine},
   year    = {2026},
-  note    = {Submitted manuscript}
+  note    = {Manuscript under review}
 }
 ```
 
